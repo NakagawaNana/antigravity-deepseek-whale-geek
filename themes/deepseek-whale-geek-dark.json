@@ -1,0 +1,62 @@
+{
+  "id": "deepseek-whale-geek-dark",
+  "label": "DeepSeek 蓝色大肥鱼 · Geek",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f1526",
+    "foreground": "#eaf2ff",
+    "primary": "#60a5fa",
+    "primaryForeground": "#0b101e",
+    "codeForeground": "#93c5fd",
+    "sidebar": "#0b101e",
+    "card": "#162038",
+    "homeGlow": "#60a5fa2b",
+    "border": "#93c5fd1e",
+    "cardBorder": "#60a5fa33",
+    "link": "#7dd3fc",
+    "success": "#5eead4",
+    "warning": "#fcd34d",
+    "error": "#f48fb1",
+    "sidebarStrong": "#080c17",
+    "cardStrong": "#1c2946",
+    "borderStrong": "#93c5fd34",
+    "cardBorderStrong": "#60a5fa54"
+  },
+  "syntax": {
+    "comment": "#758bb0",
+    "punctuation": "#94a9c9",
+    "property": "#7dd3fc",
+    "deleted": "#f48fb1",
+    "inserted": "#5eead4",
+    "tag": "#f48fb1",
+    "constant": "#fcd34d",
+    "number": "#fcd34d",
+    "string": "#6ee7b7",
+    "attrName": "#a5b4fc",
+    "builtin": "#38bdf8",
+    "operator": "#93c5fd",
+    "variable": "#eaf2ff",
+    "attrValue": "#6ee7b7",
+    "keyword": "#818cf8",
+    "function": "#60a5fa",
+    "className": "#fde68a",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/deepseek-whale-home.png",
+      "rendering": "auto",
+      "opacity": 0.96
+    },
+    "chat": {
+      "src": "assets/deepseek-whale-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.98
+    },
+    "chatColumn": {
+      "src": "assets/deepseek-whale-column.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}
